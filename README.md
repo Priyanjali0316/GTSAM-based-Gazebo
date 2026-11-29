@@ -120,8 +120,7 @@ The following parameters can be modified in the script:
 
 ## Simulation Demo
 
-A video demonstrating the simulation and robot navigation is available in the `media/` directory.
-
+[Watch the simulation video](media/simulation_demo.mp4)
 ## Project Context
 
 This implementation is part of our ongoing project:
